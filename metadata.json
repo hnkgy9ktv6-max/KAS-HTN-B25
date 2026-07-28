@@ -1,0 +1,6 @@
+{
+  "name": "KAS HTN B25",
+  "description": "Class Cash Management System for KAS HTN B25 students and Treasurer",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,42 @@
+{
+  "collections": {
+    "students": {
+      "id": "string",
+      "fullName": "string",
+      "studentId": "string",
+      "class": "string",
+      "createdAt": "timestamp"
+    },
+    "payments": {
+      "id": "string",
+      "transactionNo": "string",
+      "studentId": "string",
+      "studentName": "string",
+      "month": "string",
+      "date": "string",
+      "amount": "number",
+      "method": "string",
+      "createdAt": "timestamp"
+    },
+    "expenses": {
+      "id": "string",
+      "transactionNo": "string",
+      "date": "string",
+      "description": "string",
+      "amount": "number",
+      "notes": "string",
+      "createdAt": "timestamp"
+    },
+    "settings": {
+      "className": "string",
+      "monthlyFee": "number",
+      "treasurerName": "string",
+      "academicYear": "string"
+    },
+    "treasurer_profile": {
+      "fullName": "string",
+      "username": "string",
+      "passwordHash": "string"
+    }
+  }
+}
